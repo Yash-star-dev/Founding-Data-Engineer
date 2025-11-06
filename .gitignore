@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Airflow
+logs/
+*.log
+airflow.cfg
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+*.pid.lock
+
+# Data files
+*.npy
+*.npz
+*.csv
+*.tsv
+*.json
+*.db
+*.sqlite
+
+# Misc
+*.bak
+*.swp
+*.swo
+
+# Ignore environment files
+.env
+.env.*

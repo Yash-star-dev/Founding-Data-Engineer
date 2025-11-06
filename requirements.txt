@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pymongo
+sentence-transformers
+numpy
+pandas
+pymilvus==2.6.2
+neo4j
+sqlite-utils
+redis
+requests
+python-dotenv
+faiss-cpu   # optional fallback
